@@ -50,6 +50,7 @@ Kwangwoon University (Electronics, 1992) · Korea University MBA (Marketing, 200
 
 ## Contact
 
+- X: [@xzi1h](https://x.com/xzi1h)
 - This profile is the portfolio. Each repository README documents the architecture, the prompts and
   the part list, and links to a live demo where the project is deployed.
 - Korean UI, English docs — I write both.
