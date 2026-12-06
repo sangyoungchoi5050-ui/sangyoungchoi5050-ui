@@ -16,7 +16,7 @@ English · 한국어 (all product UIs are Korean)
 
 | Project | What it does | Stack | Demo |
 |---|---|---|---|
-| [Bid Scout](https://github.com/sangyoungchoi5050-ui/5-sangsangwuri-bid) | Collects Korean public-procurement notices, filters by keyword, downloads tender documents | Node 20 serverless · Public Data API · Vercel | [live](https://5-sangsangwuri-bid.vercel.app) |
+| [Bid Scout](https://github.com/sangyoungchoi5050-ui/5-sangsangwuri-bid) | Collects Korean public-procurement notices, filters by keyword, downloads tender documents | Node 20 serverless · Public Data API · Vercel | not deployed (repo only) |
 | [CS Console Prototype](https://github.com/sangyoungchoi5050-ui/2-customer-service-system-diagnosis-chatbot) | Knowledge-base CS assistant with three response tones and unresolved-ticket tracking | Vanilla JS · Vercel | [live](https://2-customer-service-system-diagnosis.vercel.app) |
 | [Smart Working OS](https://github.com/sangyoungchoi5050-ui/4-smart-work-flow) | Decision-making diagnostic (C·D·E·M, 8 questions) and action-plan tracker | Vanilla JS · Vercel | [live](https://4-smart-work-flow.vercel.app) |
 
