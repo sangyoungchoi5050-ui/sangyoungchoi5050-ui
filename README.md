@@ -12,13 +12,18 @@ English · 한국어 (all product UIs are Korean)
 
 ---
 
-## What I'm building now
+## Featured projects
+
+The three production sets below ship the same way: a single program you open without a build,
+with the standard prompts, user guide, technical spec and masked sample data kept beside it.
 
 | Project | What it does | Stack | Demo |
 |---|---|---|---|
+| [CAD 3D Studio](https://github.com/sangyoungchoi5050-ui/cad-3d-studio) | Single-file offline studio — drop a 2D drawing (DXF/DWG) or a 3D part (STEP/STL) and render a 1080p MP4 in the browser, no upload, no render farm | Single HTML · three.js · mp4/webm-muxer | offline — open the HTML (`file://`) |
+| [Multi-Bot Orchestration](https://github.com/sangyoungchoi5050-ui/multi-bot-orchestration) | 11-role, three-tier AI bot team — a lead that routes work, a verifier that can block delivery, execution bots below — with an interactive simulator and the role prompts (EN/KO/JSON) | Single HTML · role prompts · state-machine spec | offline — open `01-pgm/index.html` |
+| [Social Economy AX Cases](https://github.com/sangyoungchoi5050-ui/social-economy-ax-cases) | Eight real consulting cases, anonymised A–H, each rebuilt as a five-part production set: working program, standard prompts, user guide, tech spec, masked input | Single HTML tools · serverless where needed · prompts · specs | offline per case (one HTML each) |
+| [CS Diagnostic Assistant](https://github.com/sangyoungchoi5050-ui/2-customer-service-system-diagnosis-chatbot) | Knowledge-base CS assistant with three response tones and unresolved-ticket tracking, plus a six-part CS diagnosis with scoring and report | Vanilla JS · single HTML · Vercel | [live](https://2-customer-service-system-diagnosis.vercel.app) |
 | [Bid Scout](https://github.com/sangyoungchoi5050-ui/5-sangsangwuri-bid) | Collects Korean public-procurement notices, filters by keyword, downloads tender documents | Node 20 serverless · Public Data API · Vercel | not deployed (repo only) |
-| [CS Console Prototype](https://github.com/sangyoungchoi5050-ui/2-customer-service-system-diagnosis-chatbot) | Knowledge-base CS assistant with three response tones and unresolved-ticket tracking | Vanilla JS · Vercel | [live](https://2-customer-service-system-diagnosis.vercel.app) |
-| [Smart Working OS](https://github.com/sangyoungchoi5050-ui/4-smart-work-flow) | Decision-making diagnostic (C·D·E·M, 8 questions) and action-plan tracker | Vanilla JS · Vercel | [live](https://4-smart-work-flow.vercel.app) |
 
 ## What I work on
 
@@ -26,6 +31,8 @@ English · 한국어 (all product UIs are Korean)
   payment matching) into one flow with explicit rules.
 - **AI in the field** — knowledge-base assistants and agents that answer with citations, keep an
   audit trail of unresolved cases, and hand off to a human when the case leaves the script.
+- **Documents worth keeping** — a consulting deliverable repeated eight times becomes a five-part
+  set that the next organisation can run on its own.
 - **Marketing systems** — a repeatable publishing engine across Naver, YouTube, Instagram, Kakao and
   newsletters, with one source turned into six channel outputs.
 
@@ -43,5 +50,6 @@ Kwangwoon University (Electronics, 1992) · Korea University MBA (Marketing, 200
 
 ## Contact
 
-- This profile is the portfolio; each repository README links to a live demo.
+- This profile is the portfolio. Each repository README documents the architecture, the prompts and
+  the part list, and links to a live demo where the project is deployed.
 - Korean UI, English docs — I write both.
